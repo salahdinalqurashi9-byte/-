@@ -1,0 +1,184 @@
+.body {
+    color: white;
+    direction: rtl; /* لجعل النصوص تبدأ من اليمين */
+    font-family: 'Arial', sans-serif; /* يفضل استخدام خطوط عربية مثل Cairo أو Tajawal */
+    margin: 0;
+    padding: 0;  
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0; 
+    background: linear-gradient(180deg, 
+                rgb(13, 41, 80) 0%, 
+                rgb(29, 93, 104) 50%, 
+                rgb(14, 74, 94) 100%);
+    background-attachment: fixed; 
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(0, 0, 0, 0.5); /* خلفية شفافة بسيطة للبار العلوي */
+    border-radius: 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+}
+*{
+    box-sizing: border-box;
+}
+
+.hero-container {
+    display: flex;             /* هذا السحر الذي يجعلهما بجانب بعض */
+    justify-content: space-around; /* لترك مسافة متساوية بين النص والصورة */
+    align-items: center;       /* لجعلهم في منتصف الصفحة عمودياً */
+    padding: 100px 20px;       /* مساحة من الأعلى والأسفل */
+    text-align: right;         /* للتأكد من اتجاه النص العربي */
+}
+
+.hero-info {
+    flex: 1;                   /* ليعطي مساحة كافية للنص */
+}
+
+.hero-image {
+    border-radius: 50%; 
+          /* لجعل الصورة 
+
+دائرية كما في المواقع الاحترافية */
+}
+.hero-section{
+    
+    padding-top: 100px;
+    justify-content: space-between;
+    display: flex;
+
+}
+.btn{
+    text-decoration: none;
+    background-color: rgb(252, 251, 251);
+    border-radius: 20%;
+    padding: 10px;
+    margin: 20px 20px 20px 20px ;
+}
+.content{
+    color: white;
+
+}
+
+.project_content{
+    color: white;
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+ 
+
+}
+.project_img{
+    width:auto;
+    height: 600px;
+    border-radius: 20px;
+}
+
+
+.contact_me{
+    text-align: center;
+    padding-top:30px ;
+}
+.tittle{
+    margin: 10px;
+    border: 3px solid rgb(110, 238, 255);
+padding: 1px;
+    font-size: 30px;
+    color: white;
+    background-color: rgb(34, 50, 72);
+    border-radius: 10px;
+    width: auto;
+    text-align: center;
+}
+.para{
+    width: 500px;
+    color: white;
+}
+
+
+/* --- أنميشن الصورة الشخصية --- */
+.hero-image {
+    border: 3px solid rgba(255, 255, 255, 0.1); /* إطار شفاف خفيف */
+    transition: all 0.5s ease-in-out;
+    /* ربط الأنميشن: اسم الحركة | المدة | طريقة الحركة | تكرار نهائي */
+    animation: floatImage 4s ease-in-out infinite; 
+}
+
+/* تعريف حركة الطفو مع التوهج */
+@keyframes floatImage {
+    0% {
+        transform: translateY(0);
+        box-shadow: 0 5px 15px 0px rgba(0,0,0,0.6);
+    }
+    50% {
+        transform: translateY(-20px); /* ترتفع للأعلى 20 بكسل */
+
+        box-shadow: 0 25px 15px 0px rgba(189, 21, 80, 0.4); /* توهج وردي سفلي أثناء الارتفاع */
+    }
+    100% {
+        transform: translateY(0);
+        box-shadow: 0 5px 15px 0px rgba(0,0,0,0.6);
+    }
+}
+
+/* زيادة التوهج عند لمس الصورة */
+.hero-image:hover {
+    filter: brightness(1.1); /* زيادة إضاءة الصورة */
+    border-color: #bd1550; /* تلوين الإطار بالوردي */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
